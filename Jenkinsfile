@@ -14,6 +14,13 @@ pipeline {
             }
         }
 
+        stage('Validate') {
+            steps {
+                sh 'test -s src/main/webapp/index.html'
+                echo 'Application file validation successful'
+            }
+        }
+
         stage('Build') {
             steps {
                 sh 'mvn -B clean package'
