@@ -1,2 +1,2 @@
 # shopping-ap
-Jenkins webhook automatic build test.
+Jenkins webhook automatic build tests.
